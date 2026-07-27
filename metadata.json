@@ -1,0 +1,6 @@
+{
+  "name": "AppAutopsy",
+  "description": "Technical due-diligence and brutally honest product reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
